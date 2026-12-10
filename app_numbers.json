@@ -1,0 +1,245 @@
+{
+ "task": "regression",
+ "target": "log_price",
+ "columns": [
+  "accommodates",
+  "bedrooms",
+  "bathrooms",
+  "n_amenities",
+  "minimum_nights",
+  "beds",
+  "bath_shared",
+  "monthly_stay",
+  "latitude",
+  "longitude",
+  "neighbourhood_cleansed_Back Bay",
+  "neighbourhood_cleansed_Bay Village",
+  "neighbourhood_cleansed_Beacon Hill",
+  "neighbourhood_cleansed_Brighton",
+  "neighbourhood_cleansed_Charlestown",
+  "neighbourhood_cleansed_Chinatown",
+  "neighbourhood_cleansed_Dorchester",
+  "neighbourhood_cleansed_Downtown",
+  "neighbourhood_cleansed_East Boston",
+  "neighbourhood_cleansed_Fenway",
+  "neighbourhood_cleansed_Hyde Park",
+  "neighbourhood_cleansed_Jamaica Plain",
+  "neighbourhood_cleansed_Leather District",
+  "neighbourhood_cleansed_Longwood Medical Area",
+  "neighbourhood_cleansed_Mattapan",
+  "neighbourhood_cleansed_Mission Hill",
+  "neighbourhood_cleansed_North End",
+  "neighbourhood_cleansed_Roslindale",
+  "neighbourhood_cleansed_Roxbury",
+  "neighbourhood_cleansed_South Boston",
+  "neighbourhood_cleansed_South Boston Waterfront",
+  "neighbourhood_cleansed_South End",
+  "neighbourhood_cleansed_West End",
+  "neighbourhood_cleansed_West Roxbury",
+  "room_type_Hotel room",
+  "room_type_Private room",
+  "property_group_Entire guest suite",
+  "property_group_Entire home",
+  "property_group_Entire rental unit",
+  "property_group_Entire serviced apartment",
+  "property_group_Other",
+  "property_group_Private room in condo",
+  "property_group_Private room in home",
+  "property_group_Private room in rental unit",
+  "property_group_Room in hotel"
+ ],
+ "defaults": {
+  "accommodates": 2.0,
+  "bedrooms": 1.0,
+  "bathrooms": 1.0,
+  "n_amenities": 36.0,
+  "minimum_nights": 2.0,
+  "beds": 1.0,
+  "bath_shared": 0.0,
+  "monthly_stay": 0.0,
+  "latitude": 42.34380565,
+  "longitude": -71.07621,
+  "neighbourhood_cleansed_Back Bay": 0.0,
+  "neighbourhood_cleansed_Bay Village": 0.0,
+  "neighbourhood_cleansed_Beacon Hill": 0.0,
+  "neighbourhood_cleansed_Brighton": 0.0,
+  "neighbourhood_cleansed_Charlestown": 0.0,
+  "neighbourhood_cleansed_Chinatown": 0.0,
+  "neighbourhood_cleansed_Dorchester": 0.0,
+  "neighbourhood_cleansed_Downtown": 0.0,
+  "neighbourhood_cleansed_East Boston": 0.0,
+  "neighbourhood_cleansed_Fenway": 0.0,
+  "neighbourhood_cleansed_Hyde Park": 0.0,
+  "neighbourhood_cleansed_Jamaica Plain": 0.0,
+  "neighbourhood_cleansed_Leather District": 0.0,
+  "neighbourhood_cleansed_Longwood Medical Area": 0.0,
+  "neighbourhood_cleansed_Mattapan": 0.0,
+  "neighbourhood_cleansed_Mission Hill": 0.0,
+  "neighbourhood_cleansed_North End": 0.0,
+  "neighbourhood_cleansed_Roslindale": 0.0,
+  "neighbourhood_cleansed_Roxbury": 0.0,
+  "neighbourhood_cleansed_South Boston": 0.0,
+  "neighbourhood_cleansed_South Boston Waterfront": 0.0,
+  "neighbourhood_cleansed_South End": 0.0,
+  "neighbourhood_cleansed_West End": 0.0,
+  "neighbourhood_cleansed_West Roxbury": 0.0,
+  "room_type_Hotel room": 0.0,
+  "room_type_Private room": 0.0,
+  "property_group_Entire guest suite": 0.0,
+  "property_group_Entire home": 0.0,
+  "property_group_Entire rental unit": 1.0,
+  "property_group_Entire serviced apartment": 0.0,
+  "property_group_Other": 0.0,
+  "property_group_Private room in condo": 0.0,
+  "property_group_Private room in home": 0.0,
+  "property_group_Private room in rental unit": 0.0,
+  "property_group_Room in hotel": 0.0
+ },
+ "err_lo": -0.7043773799773768,
+ "err_hi": 0.8012483670159026,
+ "level": 0.9,
+ "measured_coverage": 0.9054054054054054,
+ "model_name": "Model 2 (flexible)",
+ "neighbourhoods": [
+  "Allston",
+  "Back Bay",
+  "Bay Village",
+  "Beacon Hill",
+  "Brighton",
+  "Charlestown",
+  "Chinatown",
+  "Dorchester",
+  "Downtown",
+  "East Boston",
+  "Fenway",
+  "Hyde Park",
+  "Jamaica Plain",
+  "Leather District",
+  "Longwood Medical Area",
+  "Mattapan",
+  "Mission Hill",
+  "North End",
+  "Roslindale",
+  "Roxbury",
+  "South Boston",
+  "South Boston Waterfront",
+  "South End",
+  "West End",
+  "West Roxbury"
+ ],
+ "default_neighbourhood": "Dorchester",
+ "centroids": {
+  "Allston": [
+   42.359025,
+   -71.12937335000001
+  ],
+  "Back Bay": [
+   42.34881,
+   -71.08275710000001
+  ],
+  "Bay Village": [
+   42.34926070915162,
+   -71.068324
+  ],
+  "Beacon Hill": [
+   42.35974205,
+   -71.06744
+  ],
+  "Brighton": [
+   42.34802,
+   -71.148785
+  ],
+  "Charlestown": [
+   42.37824959777832,
+   -71.06667999999999
+  ],
+  "Chinatown": [
+   42.352093,
+   -71.06081
+  ],
+  "Dorchester": [
+   42.303385,
+   -71.06317999999999
+  ],
+  "Downtown": [
+   42.35519,
+   -71.06168
+  ],
+  "East Boston": [
+   42.37801,
+   -71.03253000000001
+  ],
+  "Fenway": [
+   42.34508,
+   -71.09563
+  ],
+  "Hyde Park": [
+   42.251305,
+   -71.122005
+  ],
+  "Jamaica Plain": [
+   42.31455,
+   -71.10832727672117
+  ],
+  "Leather District": [
+   42.35122,
+   -71.05838
+  ],
+  "Longwood Medical Area": [
+   42.33832,
+   -71.10647
+  ],
+  "Mattapan": [
+   42.2750267,
+   -71.08561465
+  ],
+  "Mission Hill": [
+   42.33207,
+   -71.10673
+  ],
+  "North End": [
+   42.3660435,
+   -71.05453922606074
+  ],
+  "Roslindale": [
+   42.28409,
+   -71.131995
+  ],
+  "Roxbury": [
+   42.32426,
+   -71.0862
+  ],
+  "South Boston": [
+   42.334635000000006,
+   -71.04869136520387
+  ],
+  "South Boston Waterfront": [
+   42.34988,
+   -71.04438
+  ],
+  "South End": [
+   42.34278,
+   -71.07633
+  ],
+  "West End": [
+   42.3642049,
+   -71.06780032958984
+  ],
+  "West Roxbury": [
+   42.279415,
+   -71.15924
+  ]
+ },
+ "room_types": [
+  "Entire home/apt",
+  "Hotel room",
+  "Private room"
+ ],
+ "property_for_room": {
+  "Entire home/apt": "Entire rental unit",
+  "Hotel room": "Room in hotel",
+  "Private room": "Private room in rental unit"
+ },
+ "short_min_nights": 1.0,
+ "test_mae_usd": 119.75898106984543
+}
