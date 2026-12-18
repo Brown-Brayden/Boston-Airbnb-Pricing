@@ -3,7 +3,7 @@
 **What should a new Boston Airbnb charge per night?** This project predicts the nightly price of a Boston Airbnb listing from what a host knows before the first booking, and shows honestly how far to trust that estimate. It turns the model into a dashboard a new host can use to pick a starting price range.
 
 - **Live dashboard:** https://boston-airbnb-pricing-x3dba4ttih54prmgjndu6g.streamlit.app/
-- **Video walkthrough (3 min):** [add unlisted YouTube link]
+- **Video walkthrough (3 min):** https://www.youtube.com/watch?v=a2Zn1y1sMP4
 - **Notebook:** [`Boston_Airbnb_Pricing.ipynb`](Boston_Airbnb_Pricing.ipynb). Every number, table and figure in the project comes from it.
 
 ## Headline result
